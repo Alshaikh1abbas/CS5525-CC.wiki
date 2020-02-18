@@ -2,7 +2,7 @@
 
 ### Project Name: Appointment Booking Website.<br>
 <br>
-**Associate professor**: Baek-Young Choi.<br>
+Associate professor: Baek-Young Choi.<br>
 Course Number: COMP-SCI 5525.<br> 
 Class Name: Cloud Computing.<br>
 Term: Spring 2020.<br>
