@@ -2,11 +2,11 @@
 
 ### Project Name: Appointment Booking Website.<br>
 <br>
-Associate professor: Baek-Young Choi.<br>
-Course Number: COMP-SCI 5525.<br> 
-Class Name: Cloud Computing.<br>
-Term: Spring 2020.<br>
-School Name: University of Missouri-Kansas City.
+Associate professor: _Baek-Young Choi._<br>
+Course Number: _COMP-SCI 5525._<br> 
+Class Name: _Cloud Computing._<br>
+Term: _Spring 2020._<br>
+School Name: _University of Missouri-Kansas City._<br>
 
 ### Team Members: 
 1. Abbas Alshaikh 
